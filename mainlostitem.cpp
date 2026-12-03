@@ -1,5 +1,5 @@
 
-#include "main.h"
+#include "lost_item.h"
 #include <iostream>
 
 using namespace std;
@@ -7,15 +7,19 @@ using namespace std;
 int main() {
     int choice;
 
-    cout << "===== LOST & FOUND =====" << endl;
+    cout << "============================" << endl;
+    cout << "       LOST & FOUND         " << endl;
+    cout << "============================" << endl;
+
     cout << "1. Laporan Barang Hilang" << endl;
     cout << "2. Keluar" << endl;
+
     cout << "Pilih menu: ";
     cin >> choice;
 
     switch (choice) {
         case 1:
-            cout << "Menu Laporan Barang Hilang" << endl;
+            addLostItem();
             break;
 
         case 2:
