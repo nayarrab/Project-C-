@@ -21,13 +21,16 @@ void addLostItem() {
     }
 
     // Membuat ID laporan
-    item.id = "L" + to_string(data.size() + 1);
+    item.id = "L" + to_string(data.size() + 1) "F";
 
     // Memasukkan data laporan
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
     cout << "\n=== LAPORAN BARANG HILANG ===" << endl;
 
+    cout << "Nama Barang: ";
+    getline(cin, item.name);
+    
     cout << "Deskripsi barang: ";
     getline(cin, item.description);
 
@@ -43,6 +46,7 @@ void addLostItem() {
     // Mengubah data menjadi format JSON
     json newItem = {
         {"id", item.id},
+        {"name", item.name},
         {"description", item.description},
         {"image", item.image},
         {"clue", item.clue},
