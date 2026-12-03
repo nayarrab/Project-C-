@@ -1,3 +1,4 @@
+
 #ifndef LOST_ITEM_H
 #define LOST_ITEM_H
 
@@ -13,5 +14,7 @@ struct LostItem {
     string clue;
     string owner_name;
 };
+
+void addLostItem();
 
 #endif
