@@ -9,6 +9,7 @@ using namespace std;
 
 struct LostItem {
     string id;
+    string name;
     string description;
     string image;
     string clue;
